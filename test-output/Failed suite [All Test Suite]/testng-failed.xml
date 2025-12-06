@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Failed suite [All Test Suite]]" guice-stage="DEVELOPMENT">
+  <listeners>
+    <listener class-name="utilities.MyTestListener"/>
+    <listener class-name="org.testng.reporters.FailedReporter"/>
+  </listeners>
+  <test thread-count="5" name="ListenersXML(failed)(failed)">
+    <classes>
+      <class name="tests.C19_FailedTest">
+        <methods>
+          <include name="failed"/>
+        </methods>
+      </class> <!-- tests.C19_FailedTest -->
+    </classes>
+  </test> <!-- ListenersXML(failed)(failed) -->
+</suite> <!-- Failed suite [Failed suite [All Test Suite]] -->
